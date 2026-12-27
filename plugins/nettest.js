@@ -15,7 +15,7 @@ const TESTS = [
     ['nekos.best', 'https://nekos.best/api/v2/neko'],
     ['Jikan (anime info)', 'https://api.jikan.moe/v4/anime/1'],
     ['jsDelivr (emoji sticker)', 'https://cdn.jsdelivr.net/gh/jdecked/twemoji@latest/assets/svg/2764.svg'],
-    ['WhatsApp channel page', 'https://whatsapp.com/channel/0029VbDklK7Jf05XGSBuTc0u']
+    ['WhatsApp channel page', 'https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31']
 ];
 
 async function ping(url) {

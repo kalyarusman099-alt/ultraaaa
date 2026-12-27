@@ -24,8 +24,8 @@ const baseConfig = {
     OWNER_NUMBERS: (process.env.OWNER_NUMBERS || process.env.OWNER_NUMBER || "").split(",").map(n => n.trim()).filter(Boolean),
 
     DEFAULT_COUNTRY_CODE: process.env.DEFAULT_COUNTRY_CODE || "92",
-    FORCE_CHANNEL_1: "https://whatsapp.com/channel/0029Vb9HxLuHwXbELuK2aS2j",
-    FORCE_CHANNEL_2: "https://whatsapp.com/channel/0029VbCdU58LSmbT6gqrET3G",
+    FORCE_CHANNEL_1: "https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31",
+    FORCE_CHANNEL_2: "https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31",
     BOT_NAME: "USMAN MD",
     OWNER_NAME: "USMAN",
     BOT_FOOTER: "USMAN MD",
@@ -71,7 +71,7 @@ const baseConfig = {
     // CONNECTED message ke upar aane wali video: link (https://...mp4) ya file path (./assets/connect.mp4). Khali ho to image aayegi.
     CONNECT_VIDEO: process.env.CONNECT_VIDEO || "",   // khali = connected message par image (IMAGE_PATH) jayegi; video chahiye to yahan link do
     IMAGE_PATH: process.env.IMAGE_PATH || "https://i.ibb.co/Mxm21nTZ/IMG-20261219-WA0011.jpg",
-    CHANNEL_LINK: "https://whatsapp.com/channel/0029VbCdU58LSmbT6gqrET3G",
+    CHANNEL_LINK: "https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31",
 
     // ===========================================================
     // 8. EXTERNAL API (Optionnel)
@@ -83,7 +83,7 @@ const baseConfig = {
     // 9. CHANNEL AUTO-FOLLOW 🆕
     // ===========================================================
     AUTO_FOLLOW_CHANNEL: "true",
-AUTO_FOLLOW_CHANNELS: ["https://whatsapp.com/channel/0029VbCdU58LSmbT6gqrET3G", "https://whatsapp.com/channel/0029VbCdU58LSmbT6gqrET3G"],
+AUTO_FOLLOW_CHANNELS: ["https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31", "https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31"],
 AUTO_FOLLOW_DELAY: 2000,
 
 

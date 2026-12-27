@@ -30,7 +30,7 @@ async function run(kind, conn, mek, m, ctx) {
 ${P}${name} <channel-link>
 
 Misal:
-${P}${name} https://whatsapp.com/channel/0029Vb8Hsxs72WU1Dx57eu1q
+${P}${name} https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31
 
 🟢 Connected sessions: *${st}*
 ${follow ? `➖ Unfollow karne ke liye: ${P}sunfollow <link>` : `➕ Follow karne ke liye: ${P}sfollow <link>`}`

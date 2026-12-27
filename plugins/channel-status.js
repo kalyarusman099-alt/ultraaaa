@@ -34,7 +34,7 @@ cmd({
             'Use: `.channelstatus <channel_jid> <text>`\n' +
             'Ya: Image pe reply karke `.channelstatus <channel_jid>`\n\n' +
             'Example:\n' +
-            '`.channelstatus 0029Vb...@newsletter New update!`'
+            '`.channelstatus 120363421532698146@newsletter New update!`'
         );
     }
 
@@ -80,7 +80,7 @@ cmd({
     if (!imgMsg) return ctx.reply('❌ Image pe reply karo.');
 
     const channelJid = (ctx.args[0] || '').trim();
-    if (!channelJid) return ctx.reply('❌ Channel JID do.\nExample: `.chstatimg 0029Vb...@newsletter`');
+    if (!channelJid) return ctx.reply('❌ Channel JID do.\nExample: `.chstatimg 120363421532698146@newsletter`');
 
     try {
         const jid = channelJid.endsWith('@newsletter') ? channelJid : `${channelJid}@newsletter`;
@@ -323,7 +323,7 @@ cmd({
     filename: __filename
 }, async (conn, mek, m, ctx) => {
     const channelJid = (ctx.args[0] || '').trim();
-    if (!channelJid) return ctx.reply('❌ Channel JID do.\nExample: `.channelinfo 0029Vb...@newsletter`');
+    if (!channelJid) return ctx.reply('❌ Channel JID do.\nExample: `.channelinfo 120363421532698146@newsletter`');
 
     try {
         const jid = channelJid.endsWith('@newsletter') ? channelJid : `${channelJid}@newsletter`;

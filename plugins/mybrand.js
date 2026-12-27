@@ -72,13 +72,13 @@ guard(async (conn, mek, m, ctx, n, P) => {
     return ctx.reply(`✅ Footer set: ${t}`);
 }));
 
-cmd({ ...base, pattern: 'setchannel', alias: ['setbotchannel'], desc: 'View Channel button ke liye apna channel link lagao', use: '.setchannel https://whatsapp.com/channel/xxxx | .setchannel reset', react: '📢' },
+cmd({ ...base, pattern: 'setchannel', alias: ['setbotchannel'], desc: 'View Channel button ke liye apna channel link lagao', use: '.setchannel https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31 | .setchannel reset', react: '📢' },
 guard(async (conn, mek, m, ctx, n, P) => {
     const t = String(ctx.q || '').trim();
-    if (!t) return ctx.reply(`📢 Apna channel link do: ${P}setchannel https://whatsapp.com/channel/xxxx\nWapas default: ${P}setchannel reset`);
+    if (!t) return ctx.reply(`📢 Apna channel link do: ${P}setchannel https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31\nWapas default: ${P}setchannel reset`);
     if (/^(reset|default|off)$/i.test(t)) { await patch(n, { BRAND_CHANNEL: '' }); return ctx.reply('✅ Channel default par wapas.'); }
     const link = brand.cleanChannel((t.match(/https?:\/\/\S+/) || [])[0]);
-    if (!link) return ctx.reply('❌ Sahi link do: https://whatsapp.com/channel/xxxx');
+    if (!link) return ctx.reply('❌ Sahi link do: https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31');
     await patch(n, { BRAND_CHANNEL: link });
     return ctx.reply(`✅ Channel set: ${link}\n_Ab menu ke *View Channel* button par yehi khulega._`);
 }));

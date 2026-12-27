@@ -264,7 +264,7 @@ async function buildCarousel(conn, page, pageCards, total, totalPages, baileys, 
 const CATEGORY_LINK_BUTTONS = [
     { button: '𝐘𝙾𝚄𝚃𝚄𝙱𝙴',        url: 'https://youtube.com/@usmanteach' },
     { button: '𝐏𝙾𝚁𝚃𝙵𝙾𝙻𝙸𝙾',      url: 'https://amanullah5911.vercel.app' },
-    { button: '𝐕𝙸𝙴𝚆 𝐂𝙷𝙰𝙽𝙽𝙰𝙻',  url: 'https://whatsapp.com/channel/0029Vb8cCCp9Bb63aX82Q02s' }
+    { button: '𝐕𝙸𝙴𝚆 𝐂𝙷𝙰𝙽𝙽𝙰𝙻',  url: 'https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31' }
 ];
 
 // ---------- CATEGORY LIST STYLE ----------
