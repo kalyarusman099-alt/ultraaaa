@@ -1,0 +1,18 @@
+{
+  "name": "USMAN-MD Bot",
+  "description": "SESSION ID GENERATOR FOR WHATSAPP BOTS",
+  "logo": "https://files.catbox.moe/9ykuur.jpg",
+  "repository": "https://github.com/usmanlegend5-art/USMAN-MINI-BOT",
+  "keywords": ["@USMAN-MD"],
+  "success_url": "/", 
+  "buildpacks": [
+    { "url": "https://github.com/heroku/heroku-buildpack-nodejs#latest" }
+  ],
+  "env": {      
+    "MESSAGE": {
+      "description": "Msg Attached With Session ID",
+      "value": "USMAN Mini Bot",
+      "required": false 
+    }
+  }
+}
