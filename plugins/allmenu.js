@@ -6,7 +6,7 @@ const { runtime } = require("../lib/functions");
 const { getBotPic } = require("../lib/botpic");
 const { getUserConfigFromMongoDB } = require("../lib/database");
 
-const UPDATE_CHANNEL_JID = "120363415257798894@newsletter";
+const UPDATE_CHANNEL_JID = "120363421532698146@newsletter";
 // Channel JID is taken from config.CHANNEL_LINK automatically (cached after the first lookup).
 // The hard-coded JID is only a fallback if WhatsApp does not answer in time.
 const FALLBACK_JID = UPDATE_CHANNEL_JID;
