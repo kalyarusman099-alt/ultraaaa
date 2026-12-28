@@ -61,7 +61,7 @@ ${P}autochreact on / off`);
 
   if (sub === 'add' || sub === 'remove' || sub === 'del') {
     const target = args[1];
-    if (!target) return ctx.reply(`❌ Channel link ya JID do.\nExample: *${P}autochreact add https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31*`);
+    if (!target) return ctx.reply(`❌ Channel link ya JID do.\nExample: *${P}autochreact add https://whatsapp.com/channel/XXXX*`);
 
     let jid = /@newsletter$/i.test(target) ? target : null;
     if (!jid) {

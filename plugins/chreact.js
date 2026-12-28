@@ -51,8 +51,8 @@ async (conn, mek, m, { args, reply, from }) => {
 📌 *Usage:* .chreact <link> <emoji1> [emoji2] ...
 
 📖 *Examples:*
-.chreact https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31/302 🔥
-.chreact https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31/302 🔥 ❤️ 😂 🎉
+.chreact https://whatsapp.com/channel/0029Vb8yiOF42DcjDYgq5g0Q/302 🔥
+.chreact https://whatsapp.com/channel/0029Vb8yiOF42DcjDYgq5g0Q/302 🔥 ❤️ 😂 🎉
 
 💡 Bohat sary emojis ek saath bhi de sakte ho
 🔗 ${USE_API ? 'API-based' : 'Baileys direct — no API key'}`
