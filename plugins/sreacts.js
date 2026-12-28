@@ -88,7 +88,7 @@ ${P}sreacts <channel-post-link> ❤️ follow\n(Group mein kisi message ko *repl
 
     const parts = q.split(/\s+/);
     const link = parts.find(p => /whatsapp\.com\/channel\//i.test(p));
-    if (!link) return ctx.reply('❌ Valid channel post link do.\nMisal: https://whatsapp.com/channel/XXXX/123');
+    if (!link) return ctx.reply('❌ Valid channel post link do.\nMisal: https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31');
 
     const rest = parts.filter(p => p !== link);
     const follow = rest.some(p => /^follow$/i.test(p));

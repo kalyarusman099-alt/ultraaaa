@@ -223,7 +223,7 @@ cmd({
             '*Use:* `.reportcarding <channel_link> | <channel_name> | <details>`',
             '',
             '*Example:*',
-            '`.reportcarding https://whatsapp.com/channel/xxx | Carding Hub | CVV, dumps, fullz bech raha hai, prices bhi likhe hain`',
+            '`.reportcarding https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31 | Carding Hub | CVV, dumps, fullz bech raha hai, prices bhi likhe hain`',
             '',
             '⚠️ *IMPORTANT:*',
             '• Sirf REAL carding/scam channels report karo',
@@ -337,7 +337,7 @@ cmd({
             'Use: `.reportscamchannel <link> | <name> | <details>`',
             '',
             'Example:',
-            '`.reportscamchannel https://whatsapp.com/channel/xxx | Fake Crypto | Paisa double karne ka jhoota wada`'
+            '`.reportscamchannel https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31 | Fake Crypto | Paisa double karne ka jhoota wada`'
         ].join('\n'));
     }
 
