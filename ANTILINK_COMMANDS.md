@@ -1,4 +1,4 @@
-# 𝗥𝗜𝗭𝗢-𝐌𝐃 AntiLink Commands
+# 𝗨𝗦𝗠𝗔𝗡-𝐌𝐃 AntiLink Commands
 
 Admin-only configuration commands:
 

@@ -1,5 +1,5 @@
 // main.js
-// 𝗥𝗜𝗭𝗢-𝐌𝐃 — Updated with anti-spam + loop guards
+// 𝗨𝗦𝗠𝗔𝗡-𝐌𝐃 — Updated with anti-spam + loop guards
 
 const {
     default: makeWASocket,
@@ -106,7 +106,7 @@ if (!global.__processedMsgIds) global.__processedMsgIds = new Map();
 // kam characters = naam + random baqi (AHMAD -> AHMAD7KQ). Khali ho to normal random code.
 function buildCustomPairCode() {
     const RANDOM = '123456789ABCDEFGHJKLMNPQRSTVWXYZ';
-    const prefix = String(process.env.PAIR_CODE_PREFIX === undefined ? 'USMANXDUA' : process.env.PAIR_CODE_PREFIX)
+    const prefix = String(process.env.PAIR_CODE_PREFIX === undefined ? 'USMANXMD' : process.env.PAIR_CODE_PREFIX)
         .toUpperCase().replace(/[^A-Z0-9]/g, '').slice(0, 8);
     if (!prefix) return undefined;
     let code = prefix;
@@ -1451,8 +1451,8 @@ panelUsers.setAdapter({
     }
 });
 
-// ---------- Pair website + SEO (Google: "𝗥𝗜𝗭𝗢-𝐌𝐃") ----------
-// Public address of the website. Set SITE_URL (e.g. https://amanmd.com) for the best result;
+// ---------- Pair website + SEO (Google: "𝗨𝗦𝗠𝗔𝗡-𝐌𝐃") ----------
+// Public address of the website. Set SITE_URL (e.g. https://usmanmd.com) for the best result;
 // otherwise it is taken from the incoming request.
 function siteBase(req) {
     const fixed = String(process.env.SITE_URL || '').trim().replace(/\/+$/, '');

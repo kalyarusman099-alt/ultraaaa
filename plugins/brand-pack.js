@@ -72,7 +72,7 @@ cmd({
     desc: 'Premium/Owner: Bot ka WhatsApp naam change karo',
     category: 'tools',
     react: '✏️',
-    use: '.setbotname 𝗥𝗜𝗭𝗢-𝐌𝐃 V2',
+    use: '.setbotname 𝗨𝗦𝗠𝗔𝗡-𝐌𝐃 V2',
     filename: __filename
 }, async (conn, mek, m, ctx) => {
     if (!(await requirePremium(ctx))) return;
@@ -146,7 +146,7 @@ cmd({
         return ctx.reply(
             '❌ Kuch bhi set karne ke liye do.\n\n' +
             '*Examples:*\n' +
-            '• `.setall 𝗥𝗜𝗭𝗢-𝐌𝐃 V2 | Online 24/7 |`\n' +
+            '• `.setall 𝗨𝗦𝗠𝗔𝗡-𝐌𝐃 V2 | Online 24/7 |`\n' +
             '• `.setall | |` (sirf image reply ke saath)'
         );
     }

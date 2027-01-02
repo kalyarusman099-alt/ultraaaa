@@ -134,7 +134,7 @@ function connectVideoSource() {
 const { styleButton } = require('../lib/btnstyle');
 const quickReply = (text, id) => ({ name: 'quick_reply', buttonParamsJson: JSON.stringify({ display_text: styleButton(text), id }) });
 const urlButton = (text, url) => ({ name: 'cta_url', buttonParamsJson: JSON.stringify({ display_text: styleButton(text), url, merchant_url: url }) });
-const pairUrl = () => process.env.PAIR_URL || config.PAIR_URL || 'https://amanmd.vercel.app';
+const pairUrl = () => process.env.PAIR_URL || config.PAIR_URL || 'https://usman-md.vercel.app';
 const pairButton = () => urlButton('🔗 Pair', pairUrl());
 
 // Owner number hamesha international format mein: 03497081205 -> 923497081205
@@ -145,7 +145,7 @@ function ownerNumberIntl() {
 }
 
 // Chat Owner dabane par ye message pehle se likha hua khulega (user bas send dabaye)
-const OWNER_GREETING = '𝐇𝐢 𝐑𝐈𝐙𝐎 𝐒𝐢𝐫 👋✨\n𝐈 𝐜𝐨𝐧𝐭𝐚𝐜𝐭𝐞𝐝 𝐲𝐨𝐮 𝐟𝐫𝐨𝐦 𝐲𝐨𝐮𝐫 𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩 𝐁𝐨𝐭 🤖';
+const OWNER_GREETING = '𝐇𝐢 𝐔𝐒𝐌𝐀𝐍 𝐒𝐢𝐫 👋✨\n𝐈 𝐜𝐨𝐧𝐭𝐚𝐜𝐭𝐞𝐝 𝐲𝐨𝐮 𝐟𝐫𝐨𝐦 𝐲𝐨𝐮𝐫 𝐖𝐡𝐚𝐭𝐬𝐀𝐩𝐩 𝐁𝐨𝐭 🤖';
 
 function ownerLink(withText) {
     const n = ownerNumberIntl();
@@ -263,7 +263,7 @@ async function buildCarousel(conn, page, pageCards, total, totalPages, baileys, 
 // ---------- CATEGORY VIEW: commands sirf text me, neeche 3 link buttons (links yahan se badlein) ----------
 const CATEGORY_LINK_BUTTONS = [
     { button: '𝐘𝙾𝚄𝚃𝚄𝙱𝙴',        url: 'https://youtube.com/@usmanteach' },
-    { button: '𝐏𝙾𝚁𝚃𝙵𝙾𝙻𝙸𝙾',      url: 'https://amanullah5911.vercel.app' },
+    { button: '𝐏𝙾𝚁𝚃𝙵𝙾𝙻𝙸𝙾',      url: 'https://usman-md.vercel.app' },
     { button: '𝐕𝙸𝙴𝚆 𝐂𝙷𝙰𝙽𝙽𝙰𝙻',  url: 'https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31' }
 ];
 
@@ -400,9 +400,9 @@ async function sendCarouselMenu(conn, mek, m, ctx, pageArg, catFilter) {
 const OWNER_LINKS = [
     { name: 'YOUTUBE',        button: '▶️ YouTube',         url: 'https://www.youtube.com/@usmanteach' },
     { name: 'TELEGRAM',       button: '✈️ Telegram',        url: 'https://t.me/usmanhacker33' },
-    { name: 'TIKTOK',         button: '🎵 TikTok',          url: 'https://www.tiktok.com/@amanullah.736' },
+    { name: 'TIKTOK',         button: '🎵 TikTok',          url: 'https://www.tiktok.com/@usman' },
     { name: 'FRIENDS TOOLKIT',   button: '🧰 Usman Toolkit',    url: 'https://www.google.com/search?q=aman-tools46' },
-    { name: 'FRIENDS  PORTFOLIO', button: '🌐 Usman Portfolio',  url: 'https://amanullah5911.vercel.app' }
+    { name: 'USMAN PORTFOLIO', button: '🌐 Usman Portfolio',  url: 'https://usman-md.vercel.app' }
 ];
 
 // Body text mein links bhi hain (WhatsApp unhe khud tappable bana deta hai), buttons alag se

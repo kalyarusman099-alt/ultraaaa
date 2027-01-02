@@ -1,7 +1,7 @@
 {
   "name": "USMAN-md-bot",
-  "version": "2.10.5",
-  "description": "USMAN HELL-MD WhatsApp Bot — persistent settings, anime metadata and video-link commands",
+  "version": "2.11.1",
+  "description": "USMAN HELL-MD WhatsApp Bot \u2014 full 2027 command pass (Baileys 7.4, yt-dlp-first downloaders, VV, stickers)",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
@@ -14,19 +14,19 @@
     "postinstall": "node -e \"try{require('./lib/media-dl').ensureYtDlp().then(()=>console.log('yt-dlp ready')).catch(e=>console.log('yt-dlp will be fetched on first use:',e.message))}catch(e){console.log('postinstall skipped:',e.message)}\""
   },
   "dependencies": {
-    "@whiskeysockets/baileys": "7.0.0-rc14",
+    "@whiskeysockets/baileys": "^7.4.0",
     "axios": "^1.7.9",
     "body-parser": "^1.20.2",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
     "express": "^4.18.2",
     "node-fetch": "^2.7.0",
-    "sharp": "^0.32.6",
+    "sharp": "^0.33.5",
     "jimp": "1.6.1",
     "node-telegram-bot-api": "^0.66.0",
     "fs-extra": "^11.2.0",
     "qrcode": "^1.5.4",
-    "pino": "^8.17.0",
+    "pino": "^9.6.0",
     "@octokit/rest": "^20.0.2",
     "denethdev-ytmp3": "1.0.3",
     "cheerio": "^1.0.0",
@@ -37,7 +37,7 @@
     "@ffmpeg-installer/ffmpeg": "^1.1.0",
     "file-type": "^16.5.4",
     "edge-tts-universal": "^1.0.4",
-    "mongoose": "^8.0.0",
+    "mongoose": "^8.9.0",
     "moment-timezone": "^0.6.0",
     "@distube/ytdl-core": "^4.16.0"
   },

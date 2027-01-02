@@ -70,7 +70,7 @@ const baseConfig = {
     // ===========================================================
     // CONNECTED message ke upar aane wali video: link (https://...mp4) ya file path (./assets/connect.mp4). Khali ho to image aayegi.
     CONNECT_VIDEO: process.env.CONNECT_VIDEO || "",   // khali = connected message par image (IMAGE_PATH) jayegi; video chahiye to yahan link do
-    IMAGE_PATH: process.env.IMAGE_PATH || "https://i.ibb.co/Mxm21nTZ/IMG-20261219-WA0011.jpg",
+    IMAGE_PATH: process.env.IMAGE_PATH || "https://i.ibb.co/1GNx9zB1/usman-md.jpg",
     CHANNEL_LINK: "https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31",
 
     // ===========================================================

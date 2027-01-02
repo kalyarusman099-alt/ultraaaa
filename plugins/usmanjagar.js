@@ -63,7 +63,7 @@ cmd({
         //  1. IMAGE (with short caption only)
         // ═══════════════════════════════════════════
         await conn.sendMessage(from, {
-            image: { url: 'https://files.catbox.moe/qsauhy.jpg' },
+            image: { url: 'https://i.ibb.co/1GNx9zB1/usman-md.jpg' },
             caption:
 `${CROWN} ${G.double('GANGSTER MODE')} ${CROWN}
 

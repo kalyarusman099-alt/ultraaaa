@@ -26,7 +26,7 @@ async (conn, mek, m, { from, reply }) => {
 *┃👑 MODE :❯ ${(config.WORK_TYPE || 'public').toUpperCase()}*
 *┃👑 OWNER :❯ Private*
 *┃👑 PREFIX :❯ ❮ ${config.PREFIX || '.'} ❯*
-*┃👑 VERSION :❯ 2.4.0*
+*┃👑 VERSION :❯ 2.11.1 (2027)*
 *┃👑 TOTAL CMNDS :❯ ❮ ${totalCmds} ❯*
 *┃👑 UPTIME :❯ ${uptime()}*
 *┗──────────────⊷*

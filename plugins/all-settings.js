@@ -191,7 +191,7 @@ cmd({
     desc: "Change the displayed owner name",
     category: "settings",
     react: "👑",
-    use: ".ownername 𝐑𝐈𝐙𝐎 HACKER"
+    use: ".ownername 𝐔𝐒𝐌𝐀𝐍 HACKER"
 }, async (conn, mek, m, { args, isOwner, reply, botNumber, config }) => {
     if (!isOwner) return reply("⛔ Yeh command sirf bot owner ke liye hai.");
     const name = args.join(" ").trim();

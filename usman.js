@@ -38,7 +38,7 @@ const CHANNEL_LINK = "https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31";
 const GROUP_INVITE_LINK = "https://whatsapp.com/channel/0029VbA57nKGpLHY5V0rKS31";
 
 // ─────────── 4. IMAGE ───────────
-const IMAGE_PATH = env.IMAGE_PATH || "https://i.ibb.co/Mxm21nTZ/IMG-20261219-WA0011.jpg";
+const IMAGE_PATH = env.IMAGE_PATH || "https://i.ibb.co/1GNx9zB1/usman-md.jpg";
 
 // ─────────── 5. FAKE CONTACT CARDS (quoted bubble) ───────────
 const FAKE_CONTACT = {
@@ -111,7 +111,7 @@ const MENU = {
 
  // .menu ke buttons + categories list (connected message par bhi yahi list khulti hai)
  BTN_OPEN_CATEGORIES: "📦 𝐎𝐩𝐞𝐧 𝐂𝐚𝐭𝐞𝐠𝐨𝐫𝐢𝐞𝐬",
- BTN_DEVELOPER: "🎧 USMAN 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐨𝐫",
+ BTN_DEVELOPER: "🎧 USMAN 𝐃𝐞𝐯𝐞𝐥𝐨𝐩𝐞𝐫",
  DEVELOPER_LINK: "", // khali = owner ki WhatsApp chat; ya koi bhi link likho
  BTN_CHANNEL: "🪀 𝐕𝐢𝐞𝐰 𝐂𝐡𝐚𝐧𝐧𝐞𝐥",
  CATEGORIES_SECTION_TITLE: "🎀 CATEGORIES 🎀",

@@ -12,7 +12,7 @@ const { downloadContentFromMessage } = require('@whiskeysockets/baileys');
 // 🖼️ .toimg  — sticker pe reply karo, wapas image ban jayegi
 // =================================================================
 
-const MAX_VIDEO_SEC = 10;
+const MAX_VIDEO_SEC = 12; // 2027: slightly longer animated stickers OK
 
 function unwrap(msg) {
     let m = msg || {};
@@ -47,7 +47,7 @@ async function download(node, kind) {
 cmd({
     pattern: 'sticker',
     alias: ['s', 'stiker', 'stk', 'tosticker'],
-    desc: 'Image / video / gif ko sticker banao',
+    desc: 'Image / video / gif ko sticker banao (2027)',
     category: 'image',
     react: '🎨',
     use: '.sticker (image/video pe reply) | .sticker Pack | Author',
@@ -80,7 +80,7 @@ cmd({
             pack,
             author,
             type: crop ? StickerTypes.CROPPED : StickerTypes.FULL,
-            quality: media.kind === 'video' ? 50 : 80
+            quality: media.kind === 'video' ? 45 : 85
         });
         const out = await sticker.toBuffer();
         await conn.sendMessage(from, { sticker: out }, { quoted: mek });

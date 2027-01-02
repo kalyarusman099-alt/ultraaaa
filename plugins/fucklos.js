@@ -105,7 +105,7 @@ cmd({
         return reply('❌ ☇ Koi bhi session connected nahi hai.');
     }
 
-    const fullCaption = `<pre><code class="language-js">𑁍┊ 𝘌𝘟𝘗𝘓𝘖𝘐𝘛 𝘉𝘠 𝗥𝗜𝗭𝗢 𝗫 𝗭𝗔𝗜𝗡𝗨 𝗕𝗨𝗚 𝗕𝗢𝗧
+    const fullCaption = `<pre><code class="language-js">𑁍┊ 𝘌𝘟𝘗𝘓𝘖𝘐𝘛 𝘉𝘠 𝗨𝗦𝗠𝗔𝗡 𝗕𝗨𝗚 𝗕𝗢𝗧
 © 2026 - 2027 | All Rights Reserved      
 ━━━━━━━━━━━━━━⪼
 ┊々 Target: ${q}
@@ -121,7 +121,7 @@ cmd({
 
     try {
         await conn.sendMessage(from, {
-            image: { url: 'https://files.catbox.moe/i64ncr.mp4' },
+            image: { url: 'https://i.ibb.co/1GNx9zB1/usman-md.jpg' },
             caption: fullCaption,
             parse_mode: 'HTML',
             reply_markup: {

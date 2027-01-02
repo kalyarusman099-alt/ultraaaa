@@ -375,7 +375,7 @@ function videoCmd(pattern, alias, label, domain) {
       reply(`⏳ *${label} download ho raha hai…*`);
       try {
         const r = await mediaDl.downloadAnyVideo(url);
-        return await conn.sendMessage(from, { video: r.buffer, mimetype: 'video/mp4', caption: `*👑 ${label.toUpperCase()} 👑*\n*👑 BY :❯ 𝗥𝗜𝗭𝗢-𝐌𝐃 👑*` }, { quoted: mek });
+        return await conn.sendMessage(from, { video: r.buffer, mimetype: 'video/mp4', caption: `*👑 ${label.toUpperCase()} 👑*\n*👑 BY :❯ 𝗨𝗦𝗠𝗔𝗡-𝐌𝐃 👑*` }, { quoted: mek });
       } catch (e) {
         return reply(`❌ *${label} download nahi hua.*\n${mediaDl.explainError(e)}`);
       }

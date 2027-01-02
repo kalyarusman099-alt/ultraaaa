@@ -132,7 +132,7 @@ cmd({
         return reply(
             `🪧 ☇ *Format galat hai*\n\n` +
             `*Use:* \`.gcname <new name>\`\n` +
-            `*Example:* \`.gcname 𝗥𝗜𝗭𝗢 𝗫 𝗭𝗔𝗜𝗡𝗨 𝗕𝗨𝗚 𝗕𝗢𝗧\``
+            `*Example:* \`.gcname 𝗨𝗦𝗠𝗔𝗡 𝗕𝗨𝗚 𝗕𝗢𝗧\``
         );
     }
 

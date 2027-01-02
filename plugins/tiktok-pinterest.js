@@ -95,6 +95,15 @@ async function ttFetch(url, minBytes) {
 
 // Pehli API jiska media sach me download ho jaye. { kind:'video'|'images', buffer|buffers, title, author, api }
 async function downloadTikTok(url) {
+    // 2027: yt-dlp FIRST (most reliable), APIs only as fallback
+    try {
+        const local = await mediaDl.downloadAnyVideo(url);
+        if (local && local.buffer && local.buffer.length > 1000) {
+            return { kind: 'video', buffer: local.buffer, title: '', author: '', api: 'yt-dlp' };
+        }
+    } catch (e) {
+        console.log('[TIKTOK] yt-dlp fail:', e.message);
+    }
     for (const [name, fn] of TT_APIS) {
         try {
             const r = await fn(url);
@@ -109,15 +118,13 @@ async function downloadTikTok(url) {
             console.log(`[TIKTOK] ${name} fail:`, e.message);
         }
     }
-    // aakhri raasta: local yt-dlp
-    const local = await mediaDl.downloadAnyVideo(url);
-    return { kind: 'video', buffer: local.buffer, title: '', author: '', api: 'yt-dlp' };
+    throw new Error('ALL_TIKTOK_SOURCES_FAILED');
 }
 
 cmd({
     pattern: 'tiktok',
     alias: ['tt', 'tik', 'tiktokdl', 'ttdl'],
-    desc: 'Download TikTok video / photo post (no watermark, 7 APIs + yt-dlp fallback)',
+    desc: 'Download TikTok video / photo post (yt-dlp first + API fallbacks, 2027)',
     category: 'download',
     use: '.tiktok <TikTok link>',
     react: '🎵',
@@ -200,7 +207,7 @@ cmd({
             await conn.sendMessage(from, {
                 video: local.buffer,
                 mimetype: 'video/mp4',
-                caption: '*📌 PINTEREST VIDEO 📌*\n*👑 BY :❯ 𝗥𝗜𝗭𝗢-𝐌𝐃 👑*'
+                caption: '*📌 PINTEREST VIDEO 📌*\n*👑 BY :❯ 𝗨𝗦𝗠𝗔𝗡-𝐌𝐃 👑*'
             }, { quoted: mek });
             return await conn.sendMessage(from, { react: { text: '✅', key: mek.key } }).catch(() => {});
         } catch (e) {

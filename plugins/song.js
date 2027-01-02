@@ -38,7 +38,7 @@ function getCobaltConfig() {
 }
 
 // ═══════════════════════════════════════════
-//  MULTI-API AUDIO URL — 2026 working APIs
+//  MULTI-API AUDIO URL — 2027 resilient fallbacks (primary = yt-dlp)
 // ═══════════════════════════════════════════
 async function getAudioUrl(youtubeUrl) {
     const enc = encodeURIComponent(youtubeUrl);
@@ -62,38 +62,6 @@ async function getAudioUrl(youtubeUrl) {
             method: 'GET',
             url: `https://loader.to/ajax/download.php?format=mp3&url=${enc}`,
             parse: d => d?.id ? { download: `https://loader.to/ajax/progress.php?id=${d.id}`, title: d.title, needsFetch: true, id: d.id } : null
-        },
-        // 3. Y2Mate API
-        {
-            name: 'Y2Mate',
-            method: 'POST',
-            url: 'https://api.y2mate.com/api/convert',
-            data: { url: youtubeUrl, format: 'mp3', quality: '320' },
-            headers: { 'Content-Type': 'application/json' },
-            parse: d => d?.downloadUrl ? { download: d.downloadUrl, title: d.title } : null
-        },
-        // 4. Direct cobalt mirror
-        {
-            name: 'Cobalt-Mirror',
-            method: 'POST',
-            url: 'https://co.wuk.sh/api/json',
-            data: { url: youtubeUrl, isAudioOnly: true },
-            headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
-            parse: d => d?.url ? { download: d.url, title: null } : null
-        },
-        // 5. YTMP3 via Vercel (community)
-        {
-            name: 'YTMP3-Community',
-            method: 'GET',
-            url: `https://yt-api-psi.vercel.app/api/ytmp3?url=${enc}`,
-            parse: d => (d?.url || d?.download) ? { download: d.url || d.download, title: d.title } : null
-        },
-        // 6. Ryzen API
-        {
-            name: 'Ryzen',
-            method: 'GET',
-            url: `https://api.ryzendesu.vip/api/downloader/ytmp3?url=${enc}`,
-            parse: d => d?.url ? { download: d.url, title: d.title } : null
         },
         // 7. Optional — AlyaChan (Railway env)
         ...(process.env.ALYACHAN_API_KEY ? [{

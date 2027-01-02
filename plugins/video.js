@@ -128,7 +128,7 @@ async function downloadVideo(url) {
 cmd({
     pattern: 'video',
     alias: ['vsong', 'vs', 'playvideo', 'vid'],
-    desc: 'Search & download video by name (6 APIs)',
+    desc: 'Search & download video by name (yt-dlp first + API fallbacks)',
     category: 'download',
     react: '🎬',
     filename: __filename
@@ -148,9 +148,7 @@ async (conn, mek, m, { args, reply }) => {
 .video Bella Ciao
 .video Pasoori Shae Gill
 
-⚡ Download chain:
-1. cobalt.tools   2. cobalt-api.me   3. y2mate
-4. convert2mp3s   5. loader.to      6. loader2.to`
+⚡ Download: yt-dlp (local) first, phir public API fallbacks`
             );
         }
 

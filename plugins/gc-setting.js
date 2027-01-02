@@ -225,7 +225,7 @@ async (conn, mek, m, { from, isGroup, isAdmins, isBotAdmins, reply }) => {
     }
 
 });
-//REMOVE ADMINS BY 𝗥𝗜𝗭𝗢-𝐌𝐃 OFFICIAL 
+//REMOVE ADMINS BY 𝗨𝗦𝗠𝗔𝗡-𝐌𝐃 OFFICIAL 
 cmd({
     pattern: "removeadmins",
     alias: ["kickadmins", "kickall3", "deladmins"],

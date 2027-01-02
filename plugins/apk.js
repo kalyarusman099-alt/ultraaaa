@@ -32,7 +32,7 @@ cmd({
 
     await conn.sendMessage(from, { react: { text: '⏳', key: mek.key } });
 
-    const apiUrl = `https://ws75.aptoide.com/api/7/apps/search/query=${encodeURIComponent(query)}/limit=1`;
+    const apiUrl = `https://ws75.aptoide.com/api/7/apps/search?query=${encodeURIComponent(query)}&limit=1`;
     const response = await axios.get(apiUrl, {
       timeout: API_TIMEOUT,
       headers: API_HEADERS,
